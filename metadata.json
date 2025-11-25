@@ -1,0 +1,5 @@
+{
+  "name": "AI CONNECT",
+  "description": "An AI-powered interface to build, manage, and configure your own private WireGuard VPN server. Generates deployment scripts and client configurations instantly.",
+  "requestFramePermissions": []
+}
